@@ -1,0 +1,5 @@
+*.h5
+*.keras
+*.pkl
+*.bmp
+__pycache__/
